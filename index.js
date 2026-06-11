@@ -1,4 +1,4 @@
-let weight = 65
+let weight = 58
 let height = 1.72
 let BMI = weight / ( height * height )
 function BMIcalculator() {
